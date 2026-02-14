@@ -45,7 +45,7 @@ def monitor_user():
                 message_text = (
                     f"Teit kommentin joka oli turhan negatiivinen.\n\n"
                     f"Ihmisille suuttuminen internetissä ei ole sen arvoista. Se ei saa sua näyttämään älykkäämmältä, se ei muuta heidän mieltään ja tulet vain häpeämään sitä myöhemmin.\n\n"
-                    f"Puhu aina ystävällisesti kaikille. Ei siinä etteikö internetistä löytyisi sellaisia ihmisiä, joita ei huvittaisi kohdella hyvin. Järkevämpi on olla sanomatta sellaisille ihmisille mitään. Näin voit olla tyytyväinen siitä jalanjäljestä, jonka jätät internettiin.\n\n"
+                    f"Puhu aina ystävällisesti kaikille. Ei siinä etteikö internetistä löytyisi sellaisia ihmisiä, joille ei huvittaisi puhua nätisti. Järkevämpi on olla sanomatta sellaisille ihmisille mitään. Näin voit olla tyytyväinen siitä jalanjäljestä, jonka jätät internettiin.\n\n"
                     f"Ellei tämä ole virhe. \n\n"
                     f"**Konteksti:** [View your comment here]({full_link})"
                 )
